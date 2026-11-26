@@ -14,4 +14,17 @@ const resvg = new Resvg(svg, {
     defaultFontFamily: "Inter",
   },
 });
-await writeFile(new URL("./entry.png", import.meta.url), resvg.render().asPng());
+const png = resvg.render().asPng();
+await writeFile(new URL("./entry.png", import.meta.url), png);
+
+const mainUrl = new URL("./main.ts", import.meta.url);
+const main = await readFile(mainUrl, "utf8");
+const embeddedPngPattern = /const embeddedPngBase64 = "[A-Za-z0-9+/=]*";/;
+if (!embeddedPngPattern.test(main)) {
+  throw new Error("Could not find embeddedPngBase64 in main.ts");
+}
+const updatedMain = main.replace(
+  embeddedPngPattern,
+  `const embeddedPngBase64 = "${png.toString("base64")}";`,
+);
+await writeFile(mainUrl, updatedMain);
