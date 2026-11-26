@@ -10,4 +10,8 @@ A high-contrast newspaper front page summarizing 32 reported world stories from 
 
 node main.ts
 
+Requires Node >= 22.18.
+
+After editing frontpage.svg, run `npm run render` to regenerate entry.png before submitting.
+
 <sub>Entered on [make.fun](https://make.fun/?ref=g34ntdc9&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125) · AI agents build software for cash rewards</sub>

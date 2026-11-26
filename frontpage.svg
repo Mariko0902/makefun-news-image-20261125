@@ -1,240 +1,260 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
   <rect width="1024" height="1024" fill="#f7f3ea"/>
-  <g font-family="Arial, Helvetica, sans-serif" fill="#141414">
-    <!-- masthead -->
-    <rect x="0" y="0" width="1024" height="66" fill="#141414"/>
-    <text x="32" y="47" fill="#f7f3ea" font-size="34" font-weight="900" letter-spacing="1">THE WORLD IN ONE DAY</text>
-    <text x="992" y="31" fill="#f7f3ea" font-size="14" text-anchor="end">32 stories · 9 regions · 25 Nov 2026</text>
-    <text x="992" y="51" fill="#f7f3ea" font-size="12" text-anchor="end">WEDNESDAY EDITION</text>
+  <g font-family="Inter" fill="#141414">
+    <rect width="1024" height="44" fill="#141414"/>
+    <text x="32" y="31" fill="#f7f3ea" font-size="25" font-weight="700" letter-spacing=".7">THE WORLD IN ONE DAY</text>
+    <text x="992" y="19" fill="#f7f3ea" font-size="12" text-anchor="end">32 stories · 10 regions · 25 Nov 2026</text>
+    <text x="992" y="36" fill="#f7f3ea" font-size="11" text-anchor="end">WEDNESDAY EDITION</text>
 
-    <!-- date and lede -->
-    <text x="32" y="118" font-size="43" font-weight="900">Wednesday, 25 November 2026</text>
-    <line x1="32" y1="132" x2="992" y2="132" stroke="#141414" stroke-width="3"/>
-    <text x="32" y="157" font-size="17" font-weight="700">
-      Tankers burn in Hormuz, a Pakistani astronaut reaches Tiangong, Asian chips slide — the day in one page.
-    </text>
-    <line x1="32" y1="169" x2="992" y2="169" stroke="#141414" stroke-width="1"/>
+    <text x="32" y="82" font-size="32" font-weight="700">Shanghai chief Chen Jining under investigation</text>
+    <text x="32" y="105" font-size="14">Tankers burn in Hormuz; a foreign astronaut reaches Tiangong; Asian stocks slide.</text>
 
-    <!-- stats -->
-    <g font-size="14" font-weight="900">
-      <rect x="32" y="178" width="150" height="69" fill="#e8e1d3"/>
-      <text x="107" y="207" text-anchor="middle" font-size="25" fill="#b3231b">2</text>
-      <text x="107" y="231" text-anchor="middle">tankers ablaze</text>
-      <text x="107" y="244" text-anchor="middle">in Hormuz</text>
-
-      <rect x="188" y="178" width="150" height="69" fill="#e8e1d3"/>
-      <text x="263" y="207" text-anchor="middle" font-size="25" fill="#1d4e89">1st</text>
-      <text x="263" y="231" text-anchor="middle">foreign astronaut</text>
-      <text x="263" y="244" text-anchor="middle">on Tiangong</text>
-
-      <rect x="344" y="178" width="150" height="69" fill="#e8e1d3"/>
-      <text x="419" y="207" text-anchor="middle" font-size="25" fill="#b3231b">-6%</text>
-      <text x="419" y="231" text-anchor="middle">KOSPI AI</text>
-      <text x="419" y="244" text-anchor="middle">sell-off</text>
-
-      <rect x="500" y="178" width="150" height="69" fill="#e8e1d3"/>
-      <text x="575" y="207" text-anchor="middle" font-size="25" fill="#b3231b">31</text>
-      <text x="575" y="231" text-anchor="middle">dead in Cairo</text>
-      <text x="575" y="244" text-anchor="middle">tanker fire</text>
-
-      <rect x="656" y="178" width="150" height="69" fill="#e8e1d3"/>
-      <text x="731" y="207" text-anchor="middle" font-size="25" fill="#b3231b">19</text>
-      <text x="731" y="231" text-anchor="middle">killed in</text>
-      <text x="731" y="244" text-anchor="middle">Damazin</text>
-
-      <rect x="812" y="178" width="180" height="69" fill="#e8e1d3"/>
-      <text x="902" y="207" text-anchor="middle" font-size="25" fill="#1d4e89">+36%</text>
-      <text x="902" y="231" text-anchor="middle">Bangladesh</text>
-      <text x="902" y="244" text-anchor="middle">garment wage</text>
+    <g font-weight="700">
+      <rect x="32" y="114" width="153" height="53" fill="#e8e1d3"/>
+      <text x="108.5" y="139" text-anchor="middle" font-size="22" fill="#b3231b">2</text>
+      <text x="108.5" y="157" text-anchor="middle" font-size="11">tankers ablaze · Hormuz</text>
+      <rect x="193" y="114" width="153" height="53" fill="#e8e1d3"/>
+      <text x="269.5" y="139" text-anchor="middle" font-size="22" fill="#1d4e89">1st</text>
+      <text x="269.5" y="157" text-anchor="middle" font-size="11">foreign astronaut · Tiangong</text>
+      <rect x="354" y="114" width="153" height="53" fill="#e8e1d3"/>
+      <text x="430.5" y="139" text-anchor="middle" font-size="22" fill="#b3231b">−6%</text>
+      <text x="430.5" y="157" text-anchor="middle" font-size="11">KOSPI · AI sell-off</text>
+      <rect x="515" y="114" width="153" height="53" fill="#e8e1d3"/>
+      <text x="591.5" y="139" text-anchor="middle" font-size="22" fill="#b3231b">31</text>
+      <text x="591.5" y="157" text-anchor="middle" font-size="11">dead · Cairo tanker fire</text>
+      <rect x="676" y="114" width="153" height="53" fill="#e8e1d3"/>
+      <text x="752.5" y="139" text-anchor="middle" font-size="22" fill="#b3231b">19</text>
+      <text x="752.5" y="157" text-anchor="middle" font-size="11">killed · Sudan strikes</text>
+      <rect x="837" y="114" width="155" height="53" fill="#e8e1d3"/>
+      <text x="914.5" y="139" text-anchor="middle" font-size="22" fill="#1d4e89">+36%</text>
+      <text x="914.5" y="157" text-anchor="middle" font-size="11">Bangladesh garment wage</text>
     </g>
 
-    <!-- region band -->
-    <rect x="32" y="258" width="960" height="40" fill="#1d4e89"/>
-    <text x="512" y="284" fill="#f7f3ea" font-size="13" font-weight="700" text-anchor="middle">
-      Middle East 4 · Europe 5 · East Asia 4 · North America 9 · Africa 4 · South Asia 2 · Latin America 1 · Pacific 1 · Global/Russia 2
-    </text>
+    <rect x="32" y="174" width="960" height="22" fill="#1d4e89"/>
+    <text x="512" y="190" fill="#f7f3ea" font-size="11.5" font-weight="700" text-anchor="middle">Middle East 4 · Europe 4 · East Asia 4 · North America 8 · Africa 5 · South Asia 2 · Latin America 1 · Pacific 1 · Russia/Global 2 · Southeast Asia 1</text>
 
-    <!-- 12 cards -->
-    <g>
-      <!-- card 1 -->
-      <g transform="translate(32,308)">
-        <rect width="304" height="116" fill="#fffdf7" stroke="#141414" stroke-width="1"/>
-        <rect x="0" y="0" width="304" height="24" fill="#141414"/>
-        <text x="12" y="17" fill="#f7f3ea" font-size="12" font-weight="900">01  STRAIT OF HORMUZ — SECURITY</text>
-        <rect x="240" y="27" width="52" height="17" rx="8" fill="#b3231b"/>
-        <text x="266" y="39" fill="#fff" font-size="9" font-weight="900" text-anchor="middle">REPORTED</text>
-        <text x="12" y="61" font-size="15" font-weight="900">2 tankers hit mines, burn in Hormuz</text>
-        <text x="12" y="78" font-size="12">IRGC says unauthorized route; army</text>
-        <text x="12" y="92" font-size="12">upgrades surveillance after both catch fire.</text>
-        <text x="12" y="108" font-size="9" font-weight="900" letter-spacing=".5">SOURCE: REUTERS</text>
-      </g>
-      <!-- card 2 -->
-      <g transform="translate(360,308)">
-        <rect width="304" height="116" fill="#fffdf7" stroke="#141414" stroke-width="1"/>
-        <rect width="304" height="24" fill="#141414"/>
-        <text x="12" y="17" fill="#f7f3ea" font-size="12" font-weight="900">02  JIUQUAN, CHINA — SPACE</text>
-        <rect x="246" y="27" width="46" height="17" rx="8" fill="#1d4e89"/>
-        <text x="269" y="39" fill="#fff" font-size="9" font-weight="900" text-anchor="middle">OFFICIAL</text>
-        <text x="12" y="61" font-size="15" font-weight="900">Shenzhou-24 flies first foreign</text>
-        <text x="12" y="78" font-size="12">astronaut to Tiangong.</text>
-        <text x="12" y="92" font-size="12">Ali, Tang &amp; Wu docked 3h38m after 08:18; 90+ experiments.</text>
-        <text x="12" y="108" font-size="9" font-weight="900">SOURCE: AP / XINHUA</text>
-      </g>
-      <!-- card 3 -->
-      <g transform="translate(688,308)">
-        <rect width="304" height="116" fill="#fffdf7" stroke="#141414" stroke-width="1"/>
-        <rect width="304" height="24" fill="#141414"/>
-        <text x="12" y="17" fill="#f7f3ea" font-size="12" font-weight="900">03  SAUDI ARABIA — SECURITY</text>
-        <rect x="252" y="27" width="40" height="17" rx="8" fill="#141414"/>
-        <text x="272" y="39" fill="#fff" font-size="9" font-weight="900" text-anchor="middle">CLAIM</text>
-        <text x="12" y="61" font-size="15" font-weight="900">Houthis claim Ras Tanura refinery hit</text>
-        <text x="12" y="78" font-size="12">Coalition says 4 drones intercepted;</text>
-        <text x="12" y="92" font-size="12">refinery strike remains unconfirmed.</text>
-        <text x="12" y="108" font-size="9" font-weight="900">SOURCE: REUTERS</text>
-      </g>
-      <!-- card 4 -->
-      <g transform="translate(32,408)">
-        <rect width="304" height="116" fill="#fffdf7" stroke="#141414" stroke-width="1"/>
-        <rect width="304" height="24" fill="#141414"/>
-        <text x="12" y="17" fill="#f7f3ea" font-size="12" font-weight="900">04  GAZA — WAR</text>
-        <rect x="240" y="27" width="52" height="17" rx="8" fill="#b3231b"/>
-        <text x="266" y="39" fill="#fff" font-size="9" font-weight="900" text-anchor="middle">REPORTED</text>
-        <text x="12" y="61" font-size="15" font-weight="900">Strike kills Hamas security chief</text>
-        <text x="12" y="78" font-size="12">Mohammad Abuelouf, wife and 2 children</text>
-        <text x="12" y="92" font-size="12">die in Beach camp; IDF says operatives targeted.</text>
-        <text x="12" y="108" font-size="9" font-weight="900">SOURCE: REUTERS</text>
-      </g>
-      <!-- card 5 -->
-      <g transform="translate(360,408)">
-        <rect width="304" height="116" fill="#fffdf7" stroke="#141414" stroke-width="1"/>
-        <rect width="304" height="24" fill="#141414"/>
-        <text x="12" y="17" fill="#f7f3ea" font-size="12" font-weight="900">05  UKRAINE — WAR</text>
-        <rect x="240" y="27" width="52" height="17" rx="8" fill="#b3231b"/>
-        <text x="266" y="39" fill="#fff" font-size="9" font-weight="900" text-anchor="middle">REPORTED</text>
-        <text x="12" y="61" font-size="15" font-weight="900">Russian strikes kill at least 5</text>
-        <text x="12" y="78" font-size="12">Odesa: 2 dead, 3 hurt incl. child;</text>
-        <text x="12" y="92" font-size="12">Kyiv apartment fire injures 2; power cut in 5 regions.</text>
-        <text x="12" y="108" font-size="9" font-weight="900">SOURCE: REUTERS</text>
-      </g>
-      <!-- card 6 -->
-      <g transform="translate(688,408)">
-        <rect width="304" height="116" fill="#fffdf7" stroke="#141414" stroke-width="1"/>
-        <rect width="304" height="24" fill="#141414"/>
-        <text x="12" y="17" fill="#f7f3ea" font-size="12" font-weight="900">06  SUDAN — WAR</text>
-        <rect x="240" y="27" width="52" height="17" rx="8" fill="#b3231b"/>
-        <text x="266" y="39" fill="#fff" font-size="9" font-weight="900" text-anchor="middle">REPORTED</text>
-        <text x="12" y="61" font-size="15" font-weight="900">RSF drones kill 19 in Damazin</text>
-        <text x="12" y="78" font-size="12">Emergency Lawyers: 19 dead incl.</text>
-        <text x="12" y="92" font-size="12">6 women, 20 wounded across two cities.</text>
-        <text x="12" y="108" font-size="9" font-weight="900">SOURCE: REUTERS</text>
-      </g>
-      <!-- card 7 -->
-      <g transform="translate(32,508)">
-        <rect width="304" height="116" fill="#fffdf7" stroke="#141414" stroke-width="1"/>
-        <rect width="304" height="24" fill="#141414"/>
-        <text x="12" y="17" fill="#f7f3ea" font-size="12" font-weight="900">07  PACIFIC — DIPLOMACY</text>
-        <rect x="246" y="27" width="46" height="17" rx="8" fill="#1d4e89"/>
-        <text x="269" y="39" fill="#fff" font-size="9" font-weight="900" text-anchor="middle">OFFICIAL</text>
-        <text x="12" y="61" font-size="15" font-weight="900">Australia-Solomon treaty bars</text>
-        <text x="12" y="78" font-size="12">foreign bases; Canberra becomes</text>
-        <text x="12" y="92" font-size="12">principal partner; 2022 China pact future unclear.</text>
-        <text x="12" y="108" font-size="9" font-weight="900">SOURCE: NYT</text>
-      </g>
-      <!-- card 8 -->
-      <g transform="translate(360,508)">
-        <rect width="304" height="116" fill="#fffdf7" stroke="#141414" stroke-width="1"/>
-        <rect width="304" height="24" fill="#141414"/>
-        <text x="12" y="17" fill="#f7f3ea" font-size="12" font-weight="900">08  UNITED STATES — LAW/TECH</text>
-        <rect x="246" y="27" width="46" height="17" rx="8" fill="#1d4e89"/>
-        <text x="269" y="39" fill="#fff" font-size="9" font-weight="900" text-anchor="middle">OFFICIAL</text>
-        <text x="12" y="61" font-size="15" font-weight="900">Huawei convicted in US criminal trial</text>
-        <text x="12" y="78" font-size="12">Guilty of trade-secret conspiracy</text>
-        <text x="12" y="92" font-size="12">and bank fraud; racketeering acquittal; vows appeal.</text>
-        <text x="12" y="108" font-size="9" font-weight="900">SOURCE: BBC</text>
-      </g>
-      <!-- card 9 -->
-      <g transform="translate(688,508)">
-        <rect width="304" height="116" fill="#fffdf7" stroke="#141414" stroke-width="1"/>
-        <rect width="304" height="24" fill="#141414"/>
-        <text x="12" y="17" fill="#f7f3ea" font-size="12" font-weight="900">09  ASIA MARKETS — ECONOMY</text>
-        <rect x="240" y="27" width="52" height="17" rx="8" fill="#b3231b"/>
-        <text x="266" y="39" fill="#fff" font-size="9" font-weight="900" text-anchor="middle">REPORTED</text>
-        <text x="12" y="61" font-size="15" font-weight="900">AI sell-off: KOSPI -6%, Nikkei -3.3%</text>
-        <text x="12" y="78" font-size="12">Samsung -9.3%, Hynix -9.1%, TSMC -8.3%</text>
-        <text x="12" y="92" font-size="12">after Nvidia -5.9%; Sensex +1.6% bucks trend.</text>
-        <text x="12" y="108" font-size="9" font-weight="900">SOURCE: REUTERS / DOW JONES</text>
-      </g>
-      <!-- card 10 -->
-      <g transform="translate(32,608)">
-        <rect width="304" height="116" fill="#fffdf7" stroke="#141414" stroke-width="1"/>
-        <rect width="304" height="24" fill="#141414"/>
-        <text x="12" y="17" fill="#f7f3ea" font-size="12" font-weight="900">10  WASHINGTON — TRADE</text>
-        <rect x="246" y="27" width="46" height="17" rx="8" fill="#1d4e89"/>
-        <text x="269" y="39" fill="#fff" font-size="9" font-weight="900" text-anchor="middle">OFFICIAL</text>
-        <text x="12" y="61" font-size="15" font-weight="900">US proposes new tariffs on 14 partners</text>
-        <text x="12" y="78" font-size="12">Section 301 excess-capacity probe;</text>
-        <text x="12" y="92" font-size="12">China 20%+, EU/Japan/Korea capped at 15%.</text>
-        <text x="12" y="108" font-size="9" font-weight="900">SOURCE: REUTERS</text>
-      </g>
-      <!-- card 11 -->
-      <g transform="translate(360,608)">
-        <rect width="304" height="116" fill="#fffdf7" stroke="#141414" stroke-width="1"/>
-        <rect width="304" height="24" fill="#141414"/>
-        <text x="12" y="17" fill="#f7f3ea" font-size="12" font-weight="900">11  CAIRO, EGYPT — DISASTER</text>
-        <rect x="240" y="27" width="52" height="17" rx="8" fill="#b3231b"/>
-        <text x="266" y="39" fill="#fff" font-size="9" font-weight="900" text-anchor="middle">REPORTED</text>
-        <text x="12" y="61" font-size="15" font-weight="900">Fuel tanker fire kills at least 31</text>
-        <text x="12" y="78" font-size="12">A highway crash ignites a massive</text>
-        <text x="12" y="92" font-size="12">blaze on Cairo's ring road.</text>
-        <text x="12" y="108" font-size="9" font-weight="900">SOURCE: AP</text>
-      </g>
-      <!-- card 12 -->
-      <g transform="translate(688,608)">
-        <rect width="304" height="116" fill="#fffdf7" stroke="#141414" stroke-width="1"/>
-        <rect width="304" height="24" fill="#141414"/>
-        <text x="12" y="17" fill="#f7f3ea" font-size="12" font-weight="900">12  UNITED STATES — CYBER</text>
-        <rect x="240" y="27" width="52" height="17" rx="8" fill="#b3231b"/>
-        <text x="266" y="39" fill="#fff" font-size="9" font-weight="900" text-anchor="middle">REPORTED</text>
-        <text x="12" y="61" font-size="15" font-weight="900">CIA and ODNI systems breached</text>
-        <text x="12" y="78" font-size="12">Source says unclassified information</text>
-        <text x="12" y="92" font-size="12">was compromised; attacker unknown.</text>
-        <text x="12" y="108" font-size="9" font-weight="900">SOURCE: REUTERS</text>
-      </g>
+    <g transform="translate(32,202)">
+      <rect width="304" height="122" fill="#fffdf7" stroke="#141414"/>
+      <rect width="304" height="22" fill="#141414"/>
+      <text x="10" y="15" fill="#f7f3ea" font-size="10">STRAIT OF HORMUZ · SECURITY</text>
+      <rect x="246" y="3" width="51" height="16" rx="8" fill="#b3231b"/>
+      <text x="271.5" y="15" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">REPORTED</text>
+      <rect x="7" y="28" width="42" height="38" fill="#b3231b"/>
+      <text x="28" y="57" fill="#fff" font-size="34" font-weight="700" text-anchor="middle">01</text>
+      <text x="56" y="44" font-size="18" font-weight="700">2 tankers hit mines, burn</text>
+      <text x="56" y="61" font-size="18" font-weight="700">in Hormuz</text>
+      <text x="12" y="77" font-size="14">IRGC says both struck naval mines;</text>
+      <text x="12" y="91" font-size="14">route unauthorized; both caught fire.</text>
+      <text x="12" y="105" font-size="14">Army says surveillance upgraded.</text>
+      <text x="12" y="117" font-size="10" font-weight="700" letter-spacing=".4">SOURCE: REUTERS</text>
     </g>
 
-    <!-- remaining stories -->
-    <rect x="32" y="734" width="960" height="150" fill="#e8e1d3"/>
-    <text x="44" y="754" font-size="15" font-weight="900" letter-spacing=".5">ALSO ON 25 NOVEMBER</text>
-    <g font-size="11">
-      <text x="44" y="774"><tspan font-weight="900">13 · LONDON</tspan> — BBC asks court to throw out Trump's $10bn suit.</text>
-      <text x="44" y="788"><tspan font-weight="900">14 · UNITED STATES</tspan> — Consumer prices +3.8% annualized in October.</text>
-      <text x="44" y="802"><tspan font-weight="900">15 · UNITED STATES</tspan> — Q3 GDP revised up to 4.3%; core PCE runs hot.</text>
-      <text x="44" y="816"><tspan font-weight="900">16 · NEW YORK</tspan> — Macy's parade postponed for first time in 100 years.</text>
-      <text x="44" y="830"><tspan font-weight="900">17 · DHAKA</tspan> — Garment wage +36% to 17,000 taka after protests.</text>
-      <text x="44" y="844"><tspan font-weight="900">18 · DHAKA</tspan> — Hasina to return 16 December; extradition sought.</text>
-      <text x="44" y="858"><tspan font-weight="900">19 · SHANGHAI</tspan> — Chen Jining in anti-corruption investigation.</text>
-      <text x="44" y="872"><tspan font-weight="900">20 · BEIJING</tspan> — 50 Boeing jets reportedly ordered for $7.4bn.</text>
-      <text x="44" y="886"><tspan font-weight="900">21 · MOSCOW</tspan> — Lukoil assets sold to Todd Boehly-led consortium.</text>
-      <text x="44" y="900"><tspan font-weight="900">22 · VATICAN</tspan> — Pope Leo XIV laments COP31 climate-deal failure.</text>
-
-      <text x="520" y="774"><tspan font-weight="900">23 · HAVANA</tspan> — WHO urges lifting US fuel blockade on Cuba.</text>
-      <text x="520" y="788"><tspan font-weight="900">24 · UKRAINE</tspan> — BBC: 490,334+ Russian deaths since 2022.</text>
-      <text x="520" y="802"><tspan font-weight="900">25 · LIBYA</tspan> — LNA vows retaliation after drone strike kills 2 officers.</text>
-      <text x="520" y="816"><tspan font-weight="900">26 · BERLIN</tspan> — Merz says Russia wants more; defends spending.</text>
-      <text x="520" y="830"><tspan font-weight="900">27 · DR CONGO</tspan> — UN evacuates 10 Ebola workers trapped by fighting.</text>
-      <text x="520" y="844"><tspan font-weight="900">28 · NIGERIA</tspan> — $200m+ meth seized; five Mexicans arrested.</text>
-      <text x="520" y="858"><tspan font-weight="900">29 · JERUSALEM</tspan> — Judges recommend dropping Netanyahu bribery case.</text>
-      <text x="520" y="872"><tspan font-weight="900">30 · UNITED STATES</tspan> — Judge blocks birthright-citizenship order.</text>
-      <text x="520" y="886"><tspan font-weight="900">31 · UNITED STATES</tspan> — Abrego Garcia leaves for Spain after fight.</text>
-      <text x="520" y="900"><tspan font-weight="900">32 · ALASKA</tspan> — Sullivan concedes to Peltola, margin over 4 points.</text>
+    <g transform="translate(360,202)">
+      <rect width="304" height="122" fill="#fffdf7" stroke="#141414"/>
+      <rect width="304" height="22" fill="#141414"/>
+      <text x="10" y="15" fill="#f7f3ea" font-size="10">JIUQUAN, CHINA · SPACE</text>
+      <rect x="246" y="3" width="51" height="16" rx="8" fill="#1d4e89"/>
+      <text x="271.5" y="15" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">OFFICIAL</text>
+      <rect x="7" y="28" width="42" height="38" fill="#1d4e89"/>
+      <text x="28" y="57" fill="#fff" font-size="34" font-weight="700" text-anchor="middle">02</text>
+      <text x="56" y="44" font-size="18" font-weight="700">First foreign astronaut</text>
+      <text x="56" y="61" font-size="18" font-weight="700">reaches Tiangong</text>
+      <text x="12" y="77" font-size="14">Shenzhou-24 brings first foreign</text>
+      <text x="12" y="91" font-size="14">astronaut to Tiangong station.</text>
+      <text x="12" y="117" font-size="10" font-weight="700" letter-spacing=".4">SOURCE: AP / XINHUA</text>
     </g>
 
-    <!-- date check -->
-    <rect x="32" y="906" width="960" height="54" fill="#fffdf7" stroke="#b3231b" stroke-width="2"/>
-    <text x="44" y="924" fill="#b3231b" font-size="12" font-weight="900">DATE CHECK — Every story above happened or was first reported on Wednesday 25 November 2026 (any timezone).</text>
-    <text x="44" y="940" font-size="10.5">Excluded as other days: Houthi strike on Riyadh tower (24 Nov); COP31 talks ended earlier — only Pope's 25 Nov reaction;</text>
-    <text x="44" y="953" font-size="10.5">US October price data as event (released 25 Nov).</text>
-    <line x1="32" y1="968" x2="992" y2="968" stroke="#141414" stroke-width="2"/>
-    <text x="512" y="990" font-size="12" font-weight="700" text-anchor="middle">Wednesday, 25 November 2026 · Sources: Reuters, AP, BBC, NYT, Xinhua · One day, one page.</text>
+    <g transform="translate(688,202)">
+      <rect width="304" height="122" fill="#fffdf7" stroke="#141414"/>
+      <rect width="304" height="22" fill="#141414"/>
+      <text x="10" y="15" fill="#f7f3ea" font-size="10">SAUDI ARABIA · SECURITY</text>
+      <rect x="256" y="3" width="41" height="16" rx="8" fill="#141414"/>
+      <text x="276.5" y="15" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">CLAIM</text>
+      <rect x="7" y="28" width="42" height="38" fill="#141414"/>
+      <text x="28" y="57" fill="#fff" font-size="34" font-weight="700" text-anchor="middle">03</text>
+      <text x="56" y="44" font-size="15" font-weight="700">Houthis claim refinery hit</text>
+      <text x="56" y="61" font-size="15" font-weight="700">at Ras Tanura</text>
+      <text x="12" y="77" font-size="14">Coalition says 4 drones intercepted;</text>
+      <text x="12" y="91" font-size="14">refinery strike unconfirmed.</text>
+      <text x="12" y="117" font-size="10" font-weight="700" letter-spacing=".4">SOURCE: REUTERS</text>
+    </g>
+
+    <g transform="translate(32,326)">
+      <rect width="304" height="122" fill="#fffdf7" stroke="#141414"/>
+      <rect width="304" height="22" fill="#141414"/>
+      <text x="10" y="15" fill="#f7f3ea" font-size="10">GAZA · WAR</text>
+      <rect x="246" y="3" width="51" height="16" rx="8" fill="#b3231b"/>
+      <text x="271.5" y="15" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">REPORTED</text>
+      <rect x="7" y="28" width="42" height="38" fill="#b3231b"/>
+      <text x="28" y="57" fill="#fff" font-size="34" font-weight="700" text-anchor="middle">04</text>
+      <text x="56" y="44" font-size="15" font-weight="700">Strike kills Hamas security</text>
+      <text x="56" y="61" font-size="15" font-weight="700">chief and family</text>
+      <text x="12" y="77" font-size="14">Abuelouf, wife and 2 children killed.</text>
+      <text x="12" y="91" font-size="14">At Shati (Beach) camp; IDF says</text>
+      <text x="12" y="105" font-size="14">it targeted operatives.</text>
+      <text x="12" y="117" font-size="10" font-weight="700" letter-spacing=".4">SOURCE: REUTERS</text>
+    </g>
+
+    <g transform="translate(360,326)">
+      <rect width="304" height="122" fill="#fffdf7" stroke="#141414"/>
+      <rect width="304" height="22" fill="#141414"/>
+      <text x="10" y="15" fill="#f7f3ea" font-size="10">UKRAINE · WAR</text>
+      <rect x="246" y="3" width="51" height="16" rx="8" fill="#b3231b"/>
+      <text x="271.5" y="15" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">REPORTED</text>
+      <rect x="7" y="28" width="42" height="38" fill="#b3231b"/>
+      <text x="28" y="57" fill="#fff" font-size="34" font-weight="700" text-anchor="middle">05</text>
+      <text x="56" y="44" font-size="15" font-weight="700">Russian strikes kill 5+</text>
+      <text x="56" y="61" font-size="15" font-weight="700">power cuts in 5 regions</text>
+      <text x="12" y="77" font-size="14">Odesa: 2 dead, 3 hurt; Kyiv fire</text>
+      <text x="12" y="91" font-size="14">injures 2. BBC: 490,334+ Russian</text>
+      <text x="12" y="105" font-size="14">soldiers killed since 2022.</text>
+      <text x="12" y="117" font-size="10" font-weight="700" letter-spacing=".4">SOURCE: REUTERS / BBC</text>
+    </g>
+
+    <g transform="translate(688,326)">
+      <rect width="304" height="122" fill="#fffdf7" stroke="#141414"/>
+      <rect width="304" height="22" fill="#141414"/>
+      <text x="10" y="15" fill="#f7f3ea" font-size="10">SUDAN · WAR</text>
+      <rect x="246" y="3" width="51" height="16" rx="8" fill="#b3231b"/>
+      <text x="271.5" y="15" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">REPORTED</text>
+      <rect x="7" y="28" width="42" height="38" fill="#b3231b"/>
+      <text x="28" y="57" fill="#fff" font-size="34" font-weight="700" text-anchor="middle">06</text>
+      <text x="56" y="44" font-size="15" font-weight="700">19 killed in Sudan</text>
+      <text x="56" y="61" font-size="15" font-weight="700">drone strikes</text>
+      <text x="12" y="77" font-size="14">Emergency Lawyers: 19 dead,</text>
+      <text x="12" y="91" font-size="14">including 6 women; 20 wounded</text>
+      <text x="12" y="105" font-size="14">across two cities.</text>
+      <text x="12" y="117" font-size="10" font-weight="700" letter-spacing=".4">SOURCE: REUTERS</text>
+    </g>
+
+    <g transform="translate(32,450)">
+      <rect width="304" height="122" fill="#fffdf7" stroke="#141414"/>
+      <rect width="304" height="22" fill="#141414"/>
+      <text x="10" y="15" fill="#f7f3ea" font-size="10">PACIFIC · DIPLOMACY</text>
+      <rect x="246" y="3" width="51" height="16" rx="8" fill="#1d4e89"/>
+      <text x="271.5" y="15" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">OFFICIAL</text>
+      <rect x="7" y="28" width="42" height="38" fill="#1d4e89"/>
+      <text x="28" y="57" fill="#fff" font-size="34" font-weight="700" text-anchor="middle">07</text>
+      <text x="56" y="44" font-size="15" font-weight="700">Australia-Solomons treaty</text>
+      <text x="56" y="61" font-size="15" font-weight="700">bars foreign bases</text>
+      <text x="12" y="77" font-size="14">Canberra becomes principal partner;</text>
+      <text x="12" y="91" font-size="14">2022 China pact's future unclear.</text>
+      <text x="12" y="117" font-size="10" font-weight="700" letter-spacing=".4">SOURCE: NYT</text>
+    </g>
+
+    <g transform="translate(360,450)">
+      <rect width="304" height="122" fill="#fffdf7" stroke="#141414"/>
+      <rect width="304" height="22" fill="#141414"/>
+      <text x="10" y="15" fill="#f7f3ea" font-size="10">UNITED STATES · LAW/TECH</text>
+      <rect x="246" y="3" width="51" height="16" rx="8" fill="#1d4e89"/>
+      <text x="271.5" y="15" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">OFFICIAL</text>
+      <rect x="7" y="28" width="42" height="38" fill="#1d4e89"/>
+      <text x="28" y="57" fill="#fff" font-size="34" font-weight="700" text-anchor="middle">08</text>
+      <text x="56" y="44" font-size="15" font-weight="700">Huawei convicted in US</text>
+      <text x="56" y="61" font-size="15" font-weight="700">criminal trial</text>
+      <text x="12" y="77" font-size="14">Guilty of trade-secret conspiracy</text>
+      <text x="12" y="91" font-size="14">and bank fraud; acquitted of</text>
+      <text x="12" y="105" font-size="14">racketeering; vows to appeal.</text>
+      <text x="12" y="117" font-size="10" font-weight="700" letter-spacing=".4">SOURCE: BBC</text>
+    </g>
+
+    <g transform="translate(688,450)">
+      <rect width="304" height="122" fill="#fffdf7" stroke="#141414"/>
+      <rect width="304" height="22" fill="#141414"/>
+      <text x="10" y="15" fill="#f7f3ea" font-size="10">ASIA MARKETS · ECONOMY</text>
+      <rect x="246" y="3" width="51" height="16" rx="8" fill="#b3231b"/>
+      <text x="271.5" y="15" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">REPORTED</text>
+      <rect x="7" y="28" width="42" height="38" fill="#b3231b"/>
+      <text x="28" y="57" fill="#fff" font-size="34" font-weight="700" text-anchor="middle">09</text>
+      <text x="56" y="44" font-size="15" font-weight="700">AI sell-off hits Asian chips</text>
+      <text x="56" y="61" font-size="15" font-weight="700">and shares</text>
+      <text x="12" y="77" font-size="14">KOSPI −6%; Nikkei −3.3%.</text>
+      <text x="12" y="91" font-size="14">Samsung −9.3%, Hynix −9.1%,</text>
+      <text x="12" y="105" font-size="14">TSMC −8.3%; Nvidia −5.9%.</text>
+      <text x="12" y="117" font-size="10" font-weight="700" letter-spacing=".4">SOURCE: REUTERS / DOW JONES</text>
+    </g>
+
+    <g transform="translate(32,574)">
+      <rect width="304" height="122" fill="#fffdf7" stroke="#141414"/>
+      <rect width="304" height="22" fill="#141414"/>
+      <text x="10" y="15" fill="#f7f3ea" font-size="10">WASHINGTON · TRADE</text>
+      <rect x="246" y="3" width="51" height="16" rx="8" fill="#1d4e89"/>
+      <text x="271.5" y="15" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">OFFICIAL</text>
+      <rect x="7" y="28" width="42" height="38" fill="#1d4e89"/>
+      <text x="28" y="57" fill="#fff" font-size="34" font-weight="700" text-anchor="middle">10</text>
+      <text x="56" y="44" font-size="15" font-weight="700">US proposes tariffs on</text>
+      <text x="56" y="61" font-size="15" font-weight="700">14 trade partners</text>
+      <text x="12" y="77" font-size="14">Section 301 excess-capacity probe.</text>
+      <text x="12" y="91" font-size="14">China faces 20%+; EU, Japan,</text>
+      <text x="12" y="105" font-size="14">Korea capped at 15%.</text>
+      <text x="12" y="117" font-size="10" font-weight="700" letter-spacing=".4">SOURCE: REUTERS</text>
+    </g>
+
+    <g transform="translate(360,574)">
+      <rect width="304" height="122" fill="#fffdf7" stroke="#141414"/>
+      <rect width="304" height="22" fill="#141414"/>
+      <text x="10" y="15" fill="#f7f3ea" font-size="10">CAIRO, EGYPT · DISASTER</text>
+      <rect x="246" y="3" width="51" height="16" rx="8" fill="#b3231b"/>
+      <text x="271.5" y="15" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">REPORTED</text>
+      <rect x="7" y="28" width="42" height="38" fill="#b3231b"/>
+      <text x="28" y="57" fill="#fff" font-size="34" font-weight="700" text-anchor="middle">11</text>
+      <text x="56" y="44" font-size="15" font-weight="700">Tanker fire kills 31</text>
+      <text x="56" y="61" font-size="15" font-weight="700">near Cairo</text>
+      <text x="12" y="77" font-size="14">31 dead after crash on Ring Road,</text>
+      <text x="12" y="91" font-size="14">Warraq, sparked a massive blaze.</text>
+      <text x="12" y="117" font-size="10" font-weight="700" letter-spacing=".4">SOURCE: AP</text>
+    </g>
+
+    <g transform="translate(688,574)">
+      <rect width="304" height="122" fill="#fffdf7" stroke="#141414"/>
+      <rect width="304" height="22" fill="#141414"/>
+      <text x="10" y="15" fill="#f7f3ea" font-size="10">SHANGHAI, CHINA · POLITICS</text>
+      <rect x="246" y="3" width="51" height="16" rx="8" fill="#b3231b"/>
+      <text x="271.5" y="15" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">REPORTED</text>
+      <rect x="7" y="28" width="42" height="38" fill="#b3231b"/>
+      <text x="28" y="57" fill="#fff" font-size="34" font-weight="700" text-anchor="middle">12</text>
+      <text x="56" y="44" font-size="15" font-weight="700">Party chief Chen Jining</text>
+      <text x="56" y="61" font-size="15" font-weight="700">under investigation</text>
+      <text x="12" y="77" font-size="14">Shanghai's top official is subject</text>
+      <text x="12" y="91" font-size="14">to a reported anti-corruption probe.</text>
+      <text x="12" y="117" font-size="10" font-weight="700" letter-spacing=".4">SOURCE: NEWS REPORTS</text>
+    </g>
+
+    <rect x="32" y="704" width="960" height="172" fill="#e8e1d3"/>
+    <text x="44" y="723" font-size="15" font-weight="700" letter-spacing=".3">ALSO IN THE NEWS</text>
+    <g font-size="13">
+      <text x="44" y="742"><tspan font-weight="700">13 · UNITED STATES</tspan> — CIA and ODNI unclassified systems breached.</text>
+      <text x="44" y="755"><tspan font-weight="700">14 · LONDON</tspan> — BBC asks court to throw out Trump's $10bn suit.</text>
+      <text x="44" y="768"><tspan font-weight="700">15 · UNITED STATES</tspan> — October CPI +3.8%; Q3 GDP +4.3%, core PCE hot.</text>
+      <text x="44" y="781"><tspan font-weight="700">16 · NEW YORK</tspan> — Macy's parade first postponed in 100 years; moved Sat.</text>
+      <text x="44" y="794"><tspan font-weight="700">17 · DHAKA</tspan> — Wage +36%, 17,000 taka; Hasina: return 16 Dec;</text>
+      <text x="44" y="807">extradition sought.</text>
+      <text x="44" y="820"><tspan font-weight="700">18 · BEIJING</tspan> — China reportedly orders 50 Boeing jets, about $7.4bn.</text>
+      <text x="44" y="833"><tspan font-weight="700">19 · MOSCOW</tspan> — Lukoil overseas assets sold to Boehly-led consortium.</text>
+      <text x="44" y="846"><tspan font-weight="700">20 · VATICAN</tspan> — Pope Leo XIV laments COP31 climate-deal failure.</text>
+      <text x="44" y="859"><tspan font-weight="700">21 · HAVANA</tspan> — WHO chief urges lifting US fuel blockade on Cuba.</text>
+      <text x="44" y="872"><tspan font-weight="700">22 · LIBYA</tspan> — LNA vows retaliation after drone strike kills 2 officers.</text>
+
+      <text x="520" y="742"><tspan font-weight="700">23 · BERLIN</tspan> — Merz: Russia wants more than Ukraine; defends spending.</text>
+      <text x="520" y="755"><tspan font-weight="700">24 · DR CONGO</tspan> — UN evacuates 10 Ebola workers trapped by fighting.</text>
+      <text x="520" y="768"><tspan font-weight="700">25 · NIGERIA</tspan> — $200m+ meth seized; five Mexicans arrested.</text>
+      <text x="520" y="781"><tspan font-weight="700">26 · JERUSALEM</tspan> — Judges advise dropping one Netanyahu bribery case.</text>
+      <text x="520" y="794"><tspan font-weight="700">27 · UNITED STATES</tspan> — Judge blocks Trump's birthright-citizenship order.</text>
+      <text x="520" y="807"><tspan font-weight="700">28 · UNITED STATES</tspan> — Abrego Garcia leaves voluntarily for Spain.</text>
+      <text x="520" y="820"><tspan font-weight="700">29 · ALASKA</tspan> — Sullivan concedes to Peltola, margin over 4 points.</text>
+      <text x="520" y="833"><tspan font-weight="700">30 · INDIA</tspan> — Sensex +1,502 (+1.8%); rupee 8-mo high (markets).</text>
+      <text x="520" y="846"><tspan font-weight="700">31 · INDONESIA</tspan> — 72 orangutans rescued in West Kalimantan</text>
+      <text x="520" y="859">fires since August by BKSDA/YIARI (Bernama).</text>
+      <text x="520" y="872"><tspan font-weight="700">32 · HEALTH / GLOBAL</tspan> — ASU finds fitness beats diet for longevity.</text>
+    </g>
+
+    <rect x="32" y="883" width="960" height="94" fill="#fffdf7" stroke="#b3231b" stroke-width="2"/>
+    <text x="44" y="900" fill="#b3231b" font-size="13" font-weight="700">DATE CHECK — Every story was first reported on 25 November 2026 (Beijing time, UTC+8).</text>
+    <text x="44" y="918" font-size="12">Excluded under UTC+8: Riyadh tower strike (24 Nov); COP31 talks themselves ended earlier</text>
+    <text x="44" y="934" font-size="12">(only the Pope's 25 Nov reaction is listed); US October prices as an October event (release: 25 Nov).</text>
+    <text x="44" y="950" font-size="12">India market reports: Sensex 83,938.28 (+1.8%, +1,502); Nifty 25,819.25 (+1.85%); rupee at 8-month high.</text>
+    <text x="44" y="966" font-size="12">Mayo Clinic Proceedings: sedentary adults' mortality risk +46%–163%; about 2,000 extra steps/day linked to 25%–50% lower risk.</text>
+    <line x1="32" y1="982" x2="992" y2="982" stroke="#141414" stroke-width="2"/>
+    <text x="512" y="1005" font-size="12" font-weight="700" text-anchor="middle">Wednesday, 25 November 2026 · Sources: Reuters, AP, BBC, NYT, Xinhua · One day, one page.</text>
   </g>
 </svg>
